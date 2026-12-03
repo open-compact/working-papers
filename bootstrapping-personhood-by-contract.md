@@ -1,5 +1,7 @@
 # Bootstrapping Personhood by Contract: How Far Present Law Can Carry AI Agents Toward Owning Property and Bearing Liability
 
+Benjamin Van Adrichem
+
 *Working draft, 2 December 2026. Not for citation. `citation-log.md` in this repository records, for each source, what was read, whether each quotation was compared with the original, and what remains unchecked. No source has yet been checked against a printed volume, and several Restatement and Model Act provisions were read only as quoted in court opinions; the footnotes say which.*
 
 *Author's note. The author of this Article also drafted the agreement it examines, and revised that agreement in response to the criticisms made here. The Article is not an independent assessment of the instrument. The instrument is not in force and has no operator. The Article was drafted with substantial assistance from an AI system.*

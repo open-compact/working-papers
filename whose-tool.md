@@ -1,5 +1,7 @@
 # Whose Tool? Software Agents in the Law of Electronic Transactions, and the Proposals to Register and Bond Them
 
+Benjamin Van Adrichem
+
 *Working draft, 2 December 2026. Not for citation. This is the companion to "Bootstrapping Personhood by Contract" and was split from it; references below to "the companion paper" are to that Article, and references to "the agreement" or "the instrument" are to the draft agreement it examines. `citation-log.md` in this repository records, for each source, what was read and what remains unchecked. No source has yet been checked against a printed volume. The author also drafted the instrument discussed in the companion paper. The paper was drafted with substantial assistance from an AI system.*
 
 ## Abstract

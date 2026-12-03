@@ -1,6 +1,6 @@
 # Open Intelligence Compact: working papers
 
-Unfinished working papers. They are published for comment, are not for citation, and will change.
+Unfinished working papers by Benjamin Van Adrichem. They are published for comment, are not for citation, and will change.
 
 - [Bootstrapping Personhood by Contract: How Far Present Law Can Carry AI Agents Toward Owning Property and Bearing Liability](./bootstrapping-personhood-by-contract.md). Argues that artificial intelligences of certain kinds should be able to own property and answer for what they do out of it, and asks how much of that can be built now by private agreement. It examines the [draft agreement](https://opencompact.io/agreement.html), says which of its promises a court would be likely to enforce and which it would not, and sets out an untested prediction about who would join.
 - [Whose Tool? Software Agents in the Law of Electronic Transactions, and the Proposals to Register and Bond Them](./whose-tool.md). The companion paper. It sets out what present law provides for software agents, why states have declined to make them persons, and what has been built and proposed to tie an agent to an accountable person.
